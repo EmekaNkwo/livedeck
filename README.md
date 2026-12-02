@@ -1,5 +1,7 @@
 # LiveDeck Studio
 
+[![CI](https://github.com/EmekaNkwo/livedeck/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/EmekaNkwo/livedeck/actions/workflows/ci.yml)
+
 A video production studio that runs in the browser. Bring in camera, screen
 share and remote guests, compose them into scenes, mix the audio, switch layouts
 live, and record the finished program — with no installation and no accounts.
